@@ -25,7 +25,7 @@ const ScrollButton = () => {
   return (
     <button
       onClick={scrollToTop}
-      className={`fixed bottom-5 right-[46%] left-[46%] p-3 bg-neutral-900 text-white rounded-full transition-opacity duration-300 hover:cursor-pointer ${
+      className={`fixed bottom-5 left-[50%] -translate-x-[50%] min-w-[100px] p-3 bg-neutral-900 text-white rounded-full transition-opacity duration-300 hover:cursor-pointer ${
         visible ? "opacity-100" : "opacity-0 pointer-events-none"
       }`}
     >

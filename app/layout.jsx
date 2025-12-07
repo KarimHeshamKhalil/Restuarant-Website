@@ -20,14 +20,14 @@ export default function RootLayout({ children }) {
       <body
         className={`${rubik.className} antialiased`}
       >
-        <div className="flex flex-col mx-auto my-12 w-[600px] min-w-[700px] font-light">
+        <div className="flex flex-col mx-auto my-12 w-[80%] font-light">
           <div className="flex items-center mx-auto font-light text-xl">
             <FaGripLines />
             <IoApertureOutline />
             <FaGripLines />
           </div>
 
-          <h1 className="mb-5 text-4xl text-center">
+          <h1 className="mb-5 w-full text-4xl text-center">
             Elegance & Exclusivity
           </h1>
 

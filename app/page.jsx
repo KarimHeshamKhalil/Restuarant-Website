@@ -22,15 +22,15 @@ const Sections = () => {
       {sectionsInfo.map((section, index) => 
         <div className="-mt-32" key={index}>
           <div className="flex items-center">
-            <div className="bg-neutral-400 mt-24 mb-4 w-[500px] h-[1px]"></div>
+            <div className="bg-neutral-400 mt-24 mb-4 w-full h-[1px]"></div>
               <span className="top-10 relative px-[15px] py-[6px] border border-neutral-400 rounded-full font-light text-center">{index+1}</span>
-            <div className="bg-neutral-400 mt-24 mb-4 w-[500px] h-[1px]"></div>
+            <div className="bg-neutral-400 mt-24 mb-4 w-full h-[1px]"></div>
           </div>
 
           <Section>
-            <div className="flex gap-x-12 -mt-10 mb-10 p-5 w-[1000px] h-[400px]">
+            <div className="flex large:flex-row flex-col justify-center items-center gap-x-12 gap-y-10 mx-auto -mt-10 mb-32 large:mb-10 p-5 w-[80%] h-[500px] large:h-[400px]">
               <div className="flex flex-col items-start">
-                <h3 className="mb-8 text-3xl">
+                <h3 className="mb-8 py- w-full text-3xl text-center large:text-start">
                   {section.title}
                 </h3>
 
@@ -54,7 +54,7 @@ export default function Home() {
       
 
       <div className="flex flex-col justify-center items-center w-full">
-        <Image className="shadow-lg mb-32" src={'/images/dumm2.jpeg'} width={600} height={667} alt="Minimal Photo" />
+        <Image className="shadow-lg mb-32 w-[60%] min-w-[350px] max-w-[600px]" src={'/images/dumm2.jpeg'} width={600} height={667} alt="Minimal Photo" />
         
         <Sections />
       </div>
