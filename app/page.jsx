@@ -28,7 +28,7 @@ const Sections = () => {
           </div>
 
           <Section>
-            <div className="flex large:flex-row flex-col justify-center items-center gap-x-12 gap-y-10 mx-auto -mt-10 mb-32 large:mb-10 p-5 w-[80%] h-[500px] large:h-[400px]">
+            <div className="flex large:flex-row flex-col justify-center items-center gap-x-12 gap-y-10 mx-auto -mt-10 mb-32 large:mb-10 sm:px-5 w-[80%] h-[500px] large:h-[400px]">
               <div className="flex flex-col items-start">
                 <h3 className="mb-8 py- w-full text-3xl text-center large:text-start">
                   {section.title}
