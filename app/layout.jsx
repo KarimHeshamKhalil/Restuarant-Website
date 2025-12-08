@@ -4,6 +4,7 @@ import "./globals.css";
 import { FaGripLines } from "react-icons/fa";
 import { IoApertureOutline } from "react-icons/io5";
 import Navigation from "./components/Navigation";
+import ScrollButton from "./components/ScrollButton";
 
 const rubik = Rubik({
   subsets: ["latin"],
@@ -37,6 +38,8 @@ export default function RootLayout({ children }) {
         </div>
 
         {children}
+
+        <ScrollButton />
       </body>
     </html>
   );

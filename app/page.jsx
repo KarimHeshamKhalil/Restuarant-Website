@@ -1,7 +1,6 @@
 
 import Image from "next/image";
 import Section from "./components/Section";
-import ScrollButton from "./components/ScrollButton";
 
 const Sections = () => {
   const sectionsInfo = [
@@ -58,8 +57,6 @@ export default function Home() {
         
         <Sections />
       </div>
-
-      <ScrollButton />
     </div>
   );
 }
