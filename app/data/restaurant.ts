@@ -1,0 +1,51 @@
+export const restaurant = {
+  name: 'Flame House',
+  shortName: 'FLAME',
+  description: 'Big flavour, cooked fresh and made for your best days.',
+  phone: '+20 100 123 4567',
+  whatsapp: '201001234567',
+  instagram: 'https://instagram.com/flamehouse',
+  address: '42 El Nasr Street, New Cairo, Egypt',
+  googleMapsUrl: 'https://maps.google.com/?q=New+Cairo,+Egypt',
+  mapEmbedUrl: 'https://www.google.com/maps?q=New+Cairo,Egypt&output=embed',
+  menuPdf: '/menu.pdf',
+  heroImage: '/images/loaded-fries.jpg',
+  openingHours: [
+    ['Monday', '12:00 PM – 12:00 AM'], ['Tuesday', '12:00 PM – 12:00 AM'], ['Wednesday', '12:00 PM – 12:00 AM'],
+    ['Thursday', '12:00 PM – 1:00 AM'], ['Friday', '12:00 PM – 1:00 AM'], ['Saturday', '12:00 PM – 1:00 AM'], ['Sunday', '12:00 PM – 12:00 AM'],
+  ],
+  food: [
+    { name: 'Smoky Double', description: 'Two smashed patties, cheddar, pickles & our house smoke sauce.', price: 'EGP 195', image: '/images/smoky-double.jpeg' },
+    { name: 'Hot Honey Chicken', description: 'Crispy chicken, slaw, hot honey and a soft potato bun.', price: 'EGP 175', image: '/images/hot-honey-chicken.jpeg' },
+    { name: 'Loaded Fire Fries', description: 'Golden fries, cheese sauce, jalapeños & crunchy onion.', price: 'EGP 95', image: '/images/loaded-fries.jpg' },
+  ],
+} as const;
+
+export const copy = {
+  en: {
+    home: 'Home', menu: 'Menu', location: 'Location', contact: 'Contact', viewMenu: 'View menu', order: 'Order on WhatsApp',
+    description: 'Big flavour, cooked fresh and made for your best days.', lovedBy: 'Loved by locals',
+    heroEyebrow: 'THE FLAME IS ON', heroTitle: 'Fast food,\nturned all the way up.', fresh: 'FRESH', everyDay: 'EVERY\nSINGLE DAY',
+    featuredLabel: '01 — THE GOOD STUFF', featured: 'Meet the favourites', featuredText: 'The crowd-pleasers. The late-night heroes. The ones worth coming back for.',
+    food: [['Smoky Double', 'Two smashed patties, cheddar, pickles & our house smoke sauce.'], ['Hot Honey Chicken', 'Crispy chicken, slaw, hot honey and a soft potato bun.'], ['Loaded Fire Fries', 'Golden fries, cheese sauce, jalapeños & crunchy onion.']],
+    promiseLabel: '02 — OUR PROMISE', why: 'Why people come hungry', promiseText: 'We keep it simple: great ingredients, real care and food that arrives fast.',
+    values: [['Made fresh', 'Prepared when you order, never sitting around.'], ['Quick on the clock', 'Fresh food, fast. Exactly how it should be.'], ['Serious flavour', 'Sauces, spice and crunch in every bite.'], ['Easy on the wallet', 'Generous portions at honest prices.']],
+    locationLabel: '03 — Find the flame', hours: 'Opening hours', find: 'Find the flame', visit: 'Come say hello', address: '42 El Nasr Street, New Cairo, Egypt', getDirections: 'Get directions',
+    openingHours: [['Monday', '12:00 PM – 12:00 AM'], ['Tuesday', '12:00 PM – 12:00 AM'], ['Wednesday', '12:00 PM – 12:00 AM'], ['Thursday', '12:00 PM – 1:00 AM'], ['Friday', '12:00 PM – 1:00 AM'], ['Saturday', '12:00 PM – 1:00 AM'], ['Sunday', '12:00 PM – 12:00 AM']],
+    contactLabel: '04 — GET IN TOUCH', contactTitle: 'Good food', contactTitleEmphasis: 'is one message away.', whatsappUs: 'WHATSAPP US', orderNow: 'Order now', call: 'Call us', follow: 'FOLLOW THE FLAVOUR', mapArea: 'New Cairo', whatsapp: 'WhatsApp', instagram: 'Instagram',
+    scan: 'Scan to view our menu', menuTitle: 'Our menu', menuText: 'Everything you crave, in one easy-to-browse menu.', download: 'Download menu', fullscreen: 'Open fullscreen', fallback: 'Having trouble viewing the menu?', openNew: 'Open in a new tab', allRights: 'All rights reserved.',
+  },
+  ar: {
+    home: 'الرئيسية', menu: 'المنيو', location: 'الموقع', contact: 'تواصل', viewMenu: 'عرض المنيو', order: 'اطلب عبر واتساب',
+    description: 'نكهات كبيرة تُحضّر طازجة لتجعل يومك ألذ.', lovedBy: 'محبوب من أهل المنطقة',
+    heroEyebrow: 'الطعم على أصوله', heroTitle: 'وجبات سريعة،\nبطعم كبير.', fresh: 'طازج', everyDay: 'كل يوم\nبكل حب',
+    featuredLabel: '01 — أطباقنا المميزة', featured: 'الأكثر طلباً', featuredText: 'الأطباق التي يحبها الجميع ويعودون من أجلها.',
+    food: [['دبل سموكي', 'قطعتان برجر مهروس، شيدر، مخلل وصلصة سموكي الخاصة بنا.'], ['دجاج بالعسل الحار', 'دجاج مقرمش، كولسلو، عسل حار وخبز بطاطس طري.'], ['بطاطس فاير لودد', 'بطاطس ذهبية، صلصة جبن، هالبينو وبصل مقرمش.']],
+    promiseLabel: '02 — وعدنا لك', why: 'لماذا يأتينا الجميع وهم جائعون', promiseText: 'نحافظ على البساطة: مكونات رائعة، اهتمام حقيقي، وطعام يصل بسرعة.',
+    values: [['يُحضّر طازجاً', 'نحضّره عند طلبك، ولا نتركه ينتظر.'], ['سريع دائماً', 'طعام طازج بسرعة كما يجب أن يكون.'], ['نكهة لا تُنسى', 'صلصات وتوابل وقرمشة في كل قضمة.'], ['أسعار مناسبة', 'حصص سخية بأسعار عادلة.']],
+    locationLabel: '03 — موقعنا', hours: 'مواعيد العمل', find: 'موقعنا', visit: 'تعال زورنا', address: '42 شارع النصر، القاهرة الجديدة، مصر', getDirections: 'الاتجاهات',
+    openingHours: [['الاثنين', '12:00 م – 12:00 ص'], ['الثلاثاء', '12:00 م – 12:00 ص'], ['الأربعاء', '12:00 م – 12:00 ص'], ['الخميس', '12:00 م – 1:00 ص'], ['الجمعة', '12:00 م – 1:00 ص'], ['السبت', '12:00 م – 1:00 ص'], ['الأحد', '12:00 م – 12:00 ص']],
+    contactLabel: '04 — تواصل معنا', contactTitle: 'أكل لذيذ', contactTitleEmphasis: 'على بُعد رسالة واحدة.', whatsappUs: 'راسلنا على واتساب', orderNow: 'اطلب الآن', call: 'اتصل بنا', follow: 'تابع النكهات', mapArea: 'القاهرة الجديدة', whatsapp: 'واتساب', instagram: 'إنستغرام',
+    scan: 'امسح لعرض المنيو', menuTitle: 'المنيو', menuText: 'كل ما تشتهيه في منيو سهل التصفح.', download: 'تحميل المنيو', fullscreen: 'فتح بكامل الشاشة', fallback: 'تواجه مشكلة في عرض المنيو؟', openNew: 'افتح في صفحة جديدة', allRights: 'جميع الحقوق محفوظة.',
+  },
+} as const;

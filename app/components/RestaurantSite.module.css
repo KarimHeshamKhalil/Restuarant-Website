@@ -1,0 +1,64 @@
+.foodImage {
+  isolation: isolate;
+}
+
+.foodImageAsset {
+  height: 100% !important;
+  inset: 0 !important;
+  object-fit: cover;
+  position: absolute !important;
+  width: 100% !important;
+}
+
+.hero {
+  grid-template-columns: 45% 55%;
+}
+
+.heroPhoto {
+  min-height: max(680px, calc(100vh - 82px));
+}
+
+.heroImage {
+  object-fit: cover;
+  object-position: 54% center;
+  transform: scale(1.04);
+}
+
+.englishHeroTitle {
+  font-size: clamp(62px, 7.2vw, 118px) !important;
+  letter-spacing: 0.01em;
+  line-height: 1.01 !important;
+  max-width: 680px;
+}
+
+.arabicHeroTitle {
+  font-size: clamp(58px, 6.8vw, 108px) !important;
+  line-height: 1.06 !important;
+}
+
+.englishHeroTitle span:not(:last-child),
+.arabicHeroTitle span:not(:last-child) {
+  padding-bottom: 0.05em;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .heroPhoto {
+    min-height: 0;
+  }
+
+  .heroImage {
+    transform: scale(1.02);
+  }
+
+  .englishHeroTitle {
+    font-size: clamp(56px, 15vw, 78px) !important;
+  }
+
+  .arabicHeroTitle {
+    font-size: clamp(52px, 14vw, 74px) !important;
+  }
+}

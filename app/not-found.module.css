@@ -1,0 +1,21 @@
+.page {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  text-align: center;
+}
+
+.page h1 {
+  font: clamp(3.5rem, 8vw, 7rem) / 0.9 var(--font-display);
+  margin-bottom: 1.5rem;
+  max-width: 48rem;
+  text-transform: uppercase;
+}
+
+.page > p:not(.eyebrow) {
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
